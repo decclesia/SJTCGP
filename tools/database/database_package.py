@@ -58,13 +58,18 @@ def pinned_json(path, expected_hash):
     return json.loads(data)
 
 
-def build_policy(policy, cards, accessories, energy, additions=()):
+def build_policy(policy, cards, accessories, energy, additions=(), energy_additions=()):
     groups = index(policy["groups"], "id")
     require(policy["schemaVersion"] == 1 and policy["defaultEnabledGroups"] == ["ST1"], "Unexpected policy defaults")
     for group_id, accessory_id in additions:
         ids = groups[group_id]["accessoryIds"]
         require(accessory_id in accessories and accessory_id not in ids, f"Invalid addition: {accessory_id}")
         ids.append(accessory_id)
+        ids.sort()
+    for group_id, marker_id in energy_additions:
+        ids = groups[group_id]["energyMarkerIds"]
+        require(marker_id in energy and marker_id not in ids, f"Invalid Energy marker addition: {marker_id}")
+        ids.append(marker_id)
         ids.sort()
     ids = groups["ST1"]["accessoryIds"]
     require(len(ids) == 27 and set(ids) == ST1_ACCESSORIES, "ST1 must contain exactly the approved 27 accessories")
@@ -99,7 +104,7 @@ def install_output(staged, destination):
 
 
 def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destination, additions=(), removals=(),
-               canonical_base=None, card_additions=()):
+               canonical_base=None, card_additions=(), energy_additions=()):
     require(re.fullmatch("[0-9a-f]{40}", commit), "Expected a full canonical commit")
     baseline = pinned_json(baseline_file, baseline_sha)
     base = baseline["sourceCommit"]
@@ -131,7 +136,7 @@ def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destinati
         require(new_ids <= {item for _, item in additions}, f"Missing explicit allocation for {sorted(new_ids)}")
     energy = index(json.loads(data["energy-markers.json"]), "id")
     require(set(cards) == set(json.loads(data["card-text.json"])), "Card/text IDs differ")
-    policy = build_policy(policy, cards, accessories, energy, additions)
+    policy = build_policy(policy, cards, accessories, energy, additions, energy_additions)
     data["policy.json"] = encode(policy)
     art = {art_path(x["image"]) for rows in (cards, accessories, energy) for x in rows.values()}
     art.update(art_path(a["image"]) for c in cards.values() for a in c.get("altImages", []))
@@ -192,6 +197,8 @@ if __name__ == "__main__":
     parser.add_argument("--base-commit", help="Canonical prior commit for a multi-commit batch (default: parent)")
     parser.add_argument("--baseline-sha256", required=True)
     parser.add_argument("--add-accessory", nargs=2, action="append", default=[], metavar=("GROUP", "ID"))
+    parser.add_argument("--add-energy-marker", nargs=2, action="append", default=[], metavar=("GROUP", "ID"),
+                        help="Make an existing Energy marker available in this group's Energy list")
     parser.add_argument("--add-card", nargs=2, action="append", default=[], metavar=("GROUP", "CARD_ID"),
                         help="Assign a new canonical identity to an explicitly approved group")
     parser.add_argument("--remove-path", action="append", default=[])
@@ -199,7 +206,7 @@ if __name__ == "__main__":
     started = monotonic()
     result = pack_delta(args.repo, args.commit, args.baseline, args.baseline_sha256,
                         args.policy, args.output, args.add_accessory, args.remove_path, args.base_commit,
-                        args.add_card)
+                        args.add_card, args.add_energy_marker)
     print(json.dumps({"phase": "protected-package", "sourceCommit": result["sourceCommit"],
                       "changed": result["changedFiles"], "total": len(result["files"]),
                       "elapsedSeconds": round(monotonic() - started, 3)}))

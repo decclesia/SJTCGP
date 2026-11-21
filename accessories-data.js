@@ -1502,5 +1502,29 @@ window.SJTCG_ACCESSORIES = [
     "name": "Energy Marker YYH",
     "image": "tcga/assets/energy/YYH.jpg",
     "imageVersion": "fa3b0f7dbcf7"
+  },
+  {
+    "id": "TOKEN-GT-ELF",
+    "set": "ELF",
+    "kind": "guard",
+    "name": "Guard Token ELF",
+    "image": "tcga/assets/guard-tokens/GT-ELF.jpg",
+    "imageVersion": "55a6e4bd1087"
+  },
+  {
+    "id": "TOKEN-SJM-ELF1",
+    "set": "ELF",
+    "kind": "sj",
+    "name": "SJ Marker ELF1",
+    "image": "tcga/assets/sj-markers/SJM-ELF1.jpg",
+    "imageVersion": "94929caf9892"
+  },
+  {
+    "id": "TOKEN-SJM-ELF2",
+    "set": "ELF",
+    "kind": "sj",
+    "name": "SJ Marker ELF2",
+    "image": "tcga/assets/sj-markers/SJM-ELF2.jpg",
+    "imageVersion": "f4b3a5954a23"
   }
 ];
