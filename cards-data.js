@@ -1129,7 +1129,7 @@ window.SJTCG_CARD_DATA = [
     "cardType": "Main Deck",
     "deckLimit": 1,
     "orientation": "Landscape",
-    "imageVersion": "2f517bc12e5e"
+    "imageVersion": "e9f2fd2b81a4"
   },
   {
     "number": "EX10-021",
