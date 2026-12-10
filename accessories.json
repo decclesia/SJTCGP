@@ -773,7 +773,7 @@
     "kind": "sj",
     "name": "SJ Marker BSK2",
     "image": "tcga/assets/sj-markers/SJM-BSK2.jpg",
-    "imageVersion": "2b30e0b8905e"
+    "imageVersion": "57caca23318f"
   },
   {
     "id": "TOKEN-SJM-BSK3",
@@ -1526,5 +1526,37 @@
     "name": "SJ Marker ELF2",
     "image": "tcga/assets/sj-markers/SJM-ELF2.jpg",
     "imageVersion": "f4b3a5954a23"
+  },
+  {
+    "id": "TOKEN-GT-CLM",
+    "set": "CLM",
+    "kind": "guard",
+    "name": "Guard Token CLM",
+    "image": "tcga/assets/guard-tokens/GT-CLM.jpg",
+    "imageVersion": "8d89e07c6002"
+  },
+  {
+    "id": "TOKEN-SJM-CLM1",
+    "set": "CLM",
+    "kind": "sj",
+    "name": "SJ Marker CLM1",
+    "image": "tcga/assets/sj-markers/SJM-CLM1.jpg",
+    "imageVersion": "00fcbe33348a"
+  },
+  {
+    "id": "TOKEN-SJM-CLM2",
+    "set": "CLM",
+    "kind": "sj",
+    "name": "SJ Marker CLM2",
+    "image": "tcga/assets/sj-markers/SJM-CLM2.jpg",
+    "imageVersion": "95516bddbd3b"
+  },
+  {
+    "id": "TOKEN-SJM-CLM3",
+    "set": "CLM",
+    "kind": "sj",
+    "name": "SJ Marker CLM3",
+    "image": "tcga/assets/sj-markers/SJM-CLM3.jpg",
+    "imageVersion": "1d0d27ae1418"
   }
 ]
