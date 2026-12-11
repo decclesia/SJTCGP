@@ -19812,9 +19812,9 @@ window.SJTCG_CARD_DATA = [
     "imageVersion": "129988ad0bb1",
     "altImages": [
       {
-        "label": "ST8 Leader Reprint — Alt Art",
+        "label": "Alt Art",
         "image": "images/SD12-001-alt1.jpg",
-        "release": "ST8",
+        "release": "SD12",
         "imageVersion": "d15135d7a4da"
       }
     ]
