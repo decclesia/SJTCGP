@@ -1558,5 +1558,13 @@ window.SJTCG_ACCESSORIES = [
     "name": "SJ Marker CLM3",
     "image": "tcga/assets/sj-markers/SJM-CLM3.jpg",
     "imageVersion": "1d0d27ae1418"
+  },
+  {
+    "id": "TOKEN-SJM-TKG3",
+    "set": "TKG",
+    "kind": "sj",
+    "name": "SJ Marker TKG3",
+    "image": "tcga/assets/sj-markers/SJM-TKG3.jpg",
+    "imageVersion": "d81f78a62ee0"
   }
 ];

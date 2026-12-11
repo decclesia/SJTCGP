@@ -19774,5 +19774,301 @@
     "deckLimit": 1,
     "orientation": "Landscape",
     "imageVersion": "ac27098a2b1d"
+  },
+  {
+    "number": "PUP-151",
+    "release": "PUP",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/PUP-151.jpg",
+    "deckZone": "JUMP",
+    "cardType": "Main Deck",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "8ea92b2b42b0"
+  },
+  {
+    "number": "PUP-152",
+    "release": "PUP",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/PUP-152.jpg",
+    "deckZone": "JUMP",
+    "cardType": "Main Deck",
+    "deckLimit": 1,
+    "orientation": "Landscape",
+    "imageVersion": "ccec069639d1"
+  },
+  {
+    "number": "SD12-001",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "129988ad0bb1",
+    "altImages": [
+      {
+        "label": "ST8 Leader Reprint — Alt Art",
+        "image": "images/SD12-001-alt1.jpg",
+        "release": "ST8",
+        "imageVersion": "d15135d7a4da"
+      }
+    ]
+  },
+  {
+    "number": "SD12-002",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-002.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "bf46b93c9af2",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD12-002-alt1.jpg",
+        "release": "SD12",
+        "imageVersion": "86a06eb6ba16"
+      }
+    ]
+  },
+  {
+    "number": "SD12-003",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-003.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "e3ed78471730"
+  },
+  {
+    "number": "SD12-004",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-004.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "76590c432cad"
+  },
+  {
+    "number": "SD12-005",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-005.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "16607fe22a97",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD12-005-alt1.jpg",
+        "release": "SD12",
+        "imageVersion": "7bf6bb3567d7"
+      }
+    ]
+  },
+  {
+    "number": "SD12-006",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-006.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "c236d2d3ea48"
+  },
+  {
+    "number": "SD12-007",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-007.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "5369190fdae1"
+  },
+  {
+    "number": "SD12-008",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-008.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "b2846cb00fa7"
+  },
+  {
+    "number": "SD12-009",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-009.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "2ea6886d9195"
+  },
+  {
+    "number": "SD12-010",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-010.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "d59922699d41"
+  },
+  {
+    "number": "SD12-011",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-011.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "2900a45921cd"
+  },
+  {
+    "number": "SD12-012",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-012.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "689c8fbc72e2"
+  },
+  {
+    "number": "SD12-013",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-013.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "e1f6eacbed3b",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD12-013-alt1.jpg",
+        "release": "SD12",
+        "imageVersion": "d5342f357056"
+      }
+    ]
+  },
+  {
+    "number": "SD12-014",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-014.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "c74fad8337af"
+  },
+  {
+    "number": "SD12-015",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-015.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "77591e1d243e"
+  },
+  {
+    "number": "SD12-016",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-016.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "46af3ac09843"
+  },
+  {
+    "number": "SD12-017",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-017.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "c07ed676f12d"
+  },
+  {
+    "number": "SD12-018",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-018.jpg",
+    "deckZone": "Main",
+    "cardType": "Main Deck",
+    "deckLimit": 4,
+    "orientation": "Portrait",
+    "imageVersion": "3603e4ef6bfa"
+  },
+  {
+    "number": "SD12-019",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-019.jpg",
+    "deckZone": "JUMP",
+    "cardType": "Main Deck",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "83a092775c4c"
+  },
+  {
+    "number": "SD12-020",
+    "release": "SD12",
+    "set": "TKG",
+    "color": "Red",
+    "image": "images/SD12-020.jpg",
+    "deckZone": "JUMP",
+    "cardType": "Main Deck",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "50500dd9288b"
   }
 ]
