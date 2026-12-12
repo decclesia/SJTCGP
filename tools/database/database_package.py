@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from hashlib import sha256
+from io import BytesIO
 import json
 from pathlib import Path, PurePosixPath, PureWindowsPath
 import re
@@ -10,6 +11,7 @@ from tempfile import TemporaryDirectory
 from time import monotonic
 
 CATALOGUES = ("cards.json", "card-text.json", "accessories.json", "energy-markers.json")
+BLOB_BATCH_SIZE = 16
 # Approved Red TKG policy, SHA-256 83a89e78662ea27032b3311bce1aeef813b968ecdd4c881be92d8852aa97a227.
 ST1_ACCESSORIES = frozenset("""
 TKN-001 TOKEN-CSM TOKEN-ENERGY-GENERIC TOKEN-GKA TOKEN-GT-CSM TOKEN-GT-GKA
@@ -25,8 +27,26 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def git(repo, *args):
-    return subprocess.check_output(["git", "-C", str(repo), *args])
+def git(repo, *args, stdin_bytes=None):
+    return subprocess.check_output(["git", "-C", str(repo), *args], input=stdin_bytes)
+
+
+def committed_blobs(repo, blobs, paths):
+    # Bound memory even for large releases. Git reports raw byte lengths, so JPEG
+    # data containing newlines must be read by size, never split into lines.
+    for start in range(0, len(paths), BLOB_BATCH_SIZE):
+        batch = paths[start:start + BLOB_BATCH_SIZE]
+        requests = "".join(blobs[path] + "\n" for path in batch).encode("ascii")
+        output = git(repo, "cat-file", "--batch", stdin_bytes=requests)
+        with BytesIO(output) as stream:
+            for path in batch:
+                header = stream.readline().split()
+                require(len(header) == 3 and header[:2] == [blobs[path].encode("ascii"), b"blob"]
+                        and header[2].isdigit(), f"Unexpected Git object for {path}")
+                body = stream.read(int(header[2]))
+                require(stream.read(1) == b"\n", f"Incomplete Git blob for {path}")
+                yield path, body
+            require(not stream.read(1), "Unexpected trailing Git output")
 
 
 def digest(data):
@@ -119,7 +139,14 @@ def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destinati
         touched = set(intervening.decode().split("\0")) & prior.keys()
         require(not touched, f"Protected baseline predates canonical changes: {sorted(touched)}")
     policy = pinned_json(policy_file, prior["policy.json"]["sha256"])
-    data = {p: git(repo, "show", f"{commit}:{p}") for p in CATALOGUES}
+    blobs = {}
+    for entry in git(repo, "ls-tree", "-rz", commit).split(b"\0"):
+        if entry:
+            meta, name = entry.split(b"\t", 1)
+            mode, kind, blob = meta.split()
+            if kind == b"blob" and mode in (b"100644", b"100755"):
+                blobs[name.decode()] = blob.decode()
+    data = dict(committed_blobs(repo, blobs, CATALOGUES))
     cards = index(json.loads(data["cards.json"]), "number")
     if card_additions:
         old_cards = index(json.loads(git(repo, "show", f"{base}:cards.json")), "number")
@@ -143,30 +170,17 @@ def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destinati
     desired = art | set(data)
     removed = sorted(prior.keys() - desired)
     require(removed == sorted(removals), f"Unexpected removals: {removed}")
-    blobs = {}
-    for entry in git(repo, "ls-tree", "-rz", commit).split(b"\0"):
-        if entry:
-            meta, name = entry.split(b"\t", 1)
-            mode, kind, blob = meta.split()
-            if kind == b"blob" and mode in (b"100644", b"100755"):
-                blobs[name.decode()] = blob.decode()
+    changed_art = sorted(path for path in art if prior.get(path, {}).get("gitBlob") != blobs[path])
     destination = destination.resolve()
     destination.parent.mkdir(parents=True, exist_ok=True)
-    rows, changed = [], []
+    rows = {path: prior[path] for path in desired if path in prior}
+    changed = []
     with TemporaryDirectory(dir=destination.parent) as tmp:
         out = Path(tmp) / "output"
         stage = out / "protected-delta"
         stage.mkdir(parents=True)
-        for path in sorted(desired):
-            old = prior.get(path)
-            if path == "policy.json":
-                unchanged = old["sha256"] == digest(data[path])
-            else:
-                unchanged = old and old.get("gitBlob") == blobs[path]
-            if unchanged:
-                rows.append(old)
-                continue
-            body = data[path] if path in data else git(repo, "cat-file", "blob", blobs[path])
+
+        def stage_file(path, body):
             target = stage / path
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(body)
@@ -175,11 +189,20 @@ def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destinati
             row = dict(path=path, kind=kind, sha256=digest(body), bytes=len(body))
             if path != "policy.json":
                 row["gitBlob"] = blobs[path]
-            rows.append(row)
+            rows[path] = row
             changed.append(path)
+
+        for path in CATALOGUES:
+            if prior.get(path, {}).get("gitBlob") != blobs[path]:
+                stage_file(path, data[path])
+        if prior["policy.json"]["sha256"] != digest(data["policy.json"]):
+            stage_file("policy.json", data["policy.json"])
+        for path, body in committed_blobs(repo, blobs, changed_art):
+            stage_file(path, body)
         manifest = dict(schemaVersion=1, sourceCommit=commit, baseCommit=canonical_base,
                         stage=str(destination / "protected-delta"), stageKind="delta-only",
-                        baselineManifestSha256=baseline_sha, changedFiles=changed, files=rows)
+                        baselineManifestSha256=baseline_sha, changedFiles=sorted(changed),
+                        files=[rows[path] for path in sorted(desired)])
         if removed:
             manifest["removedFiles"] = removed
         if canonical_base != base:
