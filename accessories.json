@@ -1566,5 +1566,29 @@
     "name": "SJ Marker TKG3",
     "image": "tcga/assets/sj-markers/SJM-TKG3.jpg",
     "imageVersion": "d81f78a62ee0"
+  },
+  {
+    "id": "TOKEN-GT-PAR",
+    "set": "PAR",
+    "kind": "guard",
+    "name": "Guard Token PAR",
+    "image": "tcga/assets/guard-tokens/GT-PAR.jpg",
+    "imageVersion": "21e076266370"
+  },
+  {
+    "id": "TOKEN-SJM-PAR1",
+    "set": "PAR",
+    "kind": "sj",
+    "name": "SJ Marker PAR1",
+    "image": "tcga/assets/sj-markers/SJM-PAR1.jpg",
+    "imageVersion": "e741486a0279"
+  },
+  {
+    "id": "TOKEN-SJM-PAR2",
+    "set": "PAR",
+    "kind": "sj",
+    "name": "SJ Marker PAR2",
+    "image": "tcga/assets/sj-markers/SJM-PAR2.jpg",
+    "imageVersion": "3187ad0efd4e"
   }
 ]
