@@ -1590,5 +1590,13 @@
     "name": "SJ Marker PAR2",
     "image": "tcga/assets/sj-markers/SJM-PAR2.jpg",
     "imageVersion": "3187ad0efd4e"
+  },
+  {
+    "id": "TOKEN-SJM-BCL3",
+    "set": "BCL",
+    "kind": "sj",
+    "name": "SJ Marker BCL3",
+    "image": "tcga/assets/sj-markers/SJM-BCL3.jpg",
+    "imageVersion": "19806adb8c66"
   }
 ]

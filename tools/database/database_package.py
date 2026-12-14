@@ -123,8 +123,21 @@ def install_output(staged, destination):
         require((staged / name).read_bytes() == (destination / name).read_bytes(), f"Existing output differs: {name}")
 
 
+def add_cycles(policy, cycle_ids, card_additions):
+    """Append explicitly requested main cycles without granting viewer access."""
+    known = set(index(policy["groups"], "id"))
+    for cycle in cycle_ids:
+        require(re.fullmatch(r"ST[1-9][0-9]*", cycle) and cycle not in known,
+                f"Invalid or duplicate cycle: {cycle}")
+        require(any(group == cycle and number.startswith(cycle + "-") for group, number in card_additions),
+                f"New cycle {cycle} needs an explicit main-set card")
+        known.add(cycle)
+        policy["groups"].append(dict(id=cycle, label=cycle + " cycle", cardIds=[],
+                                     accessoryIds=[], energyMarkerIds=[], artPaths=[]))
+
+
 def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destination, additions=(), removals=(),
-               canonical_base=None, card_additions=(), energy_additions=()):
+               canonical_base=None, card_additions=(), energy_additions=(), new_cycles=()):
     require(re.fullmatch("[0-9a-f]{40}", commit), "Expected a full canonical commit")
     baseline = pinned_json(baseline_file, baseline_sha)
     base = baseline["sourceCommit"]
@@ -139,6 +152,7 @@ def pack_delta(repo, commit, baseline_file, baseline_sha, policy_file, destinati
         touched = set(intervening.decode().split("\0")) & prior.keys()
         require(not touched, f"Protected baseline predates canonical changes: {sorted(touched)}")
     policy = pinned_json(policy_file, prior["policy.json"]["sha256"])
+    add_cycles(policy, new_cycles, card_additions)
     blobs = {}
     for entry in git(repo, "ls-tree", "-rz", commit).split(b"\0"):
         if entry:
@@ -219,6 +233,8 @@ if __name__ == "__main__":
     parser.add_argument("--commit", required=True)
     parser.add_argument("--base-commit", help="Canonical prior commit for a multi-commit batch (default: parent)")
     parser.add_argument("--baseline-sha256", required=True)
+    parser.add_argument("--add-cycle", action="append", default=[], metavar="ST_NUMBER",
+                        help="Add an initially disabled main set cycle alongside explicit card assignments")
     parser.add_argument("--add-accessory", nargs=2, action="append", default=[], metavar=("GROUP", "ID"))
     parser.add_argument("--add-energy-marker", nargs=2, action="append", default=[], metavar=("GROUP", "ID"),
                         help="Make an existing Energy marker available in this group's Energy list")
@@ -229,7 +245,7 @@ if __name__ == "__main__":
     started = monotonic()
     result = pack_delta(args.repo, args.commit, args.baseline, args.baseline_sha256,
                         args.policy, args.output, args.add_accessory, args.remove_path, args.base_commit,
-                        args.add_card, args.add_energy_marker)
+                        args.add_card, args.add_energy_marker, args.add_cycle)
     print(json.dumps({"phase": "protected-package", "sourceCommit": result["sourceCommit"],
                       "changed": result["changedFiles"], "total": len(result["files"]),
                       "elapsedSeconds": round(monotonic() - started, 3)}))
