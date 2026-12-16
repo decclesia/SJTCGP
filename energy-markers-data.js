@@ -56,6 +56,13 @@ window.SJTCG_ENERGY_MARKERS = [
     "imageVersion": "caa69a0ea787"
   },
   {
+    "id": "TOKEN-CGS",
+    "set": "CGS",
+    "name": "Energy Marker CGS",
+    "image": "tcga/assets/energy/CGS.jpg",
+    "imageVersion": "9eb9355af5c4"
+  },
+  {
     "id": "TOKEN-CLM",
     "set": "CLM",
     "name": "Energy Marker CLM",

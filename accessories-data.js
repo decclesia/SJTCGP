@@ -1598,5 +1598,37 @@ window.SJTCG_ACCESSORIES = [
     "name": "SJ Marker BCL3",
     "image": "tcga/assets/sj-markers/SJM-BCL3.jpg",
     "imageVersion": "19806adb8c66"
+  },
+  {
+    "id": "TOKEN-CGS",
+    "set": "CGS",
+    "kind": "energy",
+    "name": "Energy Marker CGS",
+    "image": "tcga/assets/energy/CGS.jpg",
+    "imageVersion": "9eb9355af5c4"
+  },
+  {
+    "id": "TOKEN-GT-CGS",
+    "set": "CGS",
+    "kind": "guard",
+    "name": "Guard Token CGS",
+    "image": "tcga/assets/guard-tokens/GT-CGS.jpg",
+    "imageVersion": "afad0769f0c1"
+  },
+  {
+    "id": "TOKEN-SJM-CGS1",
+    "set": "CGS",
+    "kind": "sj",
+    "name": "SJ Marker CGS1",
+    "image": "tcga/assets/sj-markers/SJM-CGS1.jpg",
+    "imageVersion": "a0bd37c50d21"
+  },
+  {
+    "id": "TOKEN-SJM-CGS2",
+    "set": "CGS",
+    "kind": "sj",
+    "name": "SJ Marker CGS2",
+    "image": "tcga/assets/sj-markers/SJM-CGS2.jpg",
+    "imageVersion": "be3f00eaceaf"
   }
 ];
