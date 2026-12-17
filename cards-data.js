@@ -21569,7 +21569,7 @@ window.SJTCG_CARD_DATA = [
     "cardType": "Main Deck",
     "deckLimit": 1,
     "orientation": "Landscape",
-    "imageVersion": "981029d82f89"
+    "imageVersion": "2b95b127c9e6"
   },
   {
     "number": "ST9-051",
