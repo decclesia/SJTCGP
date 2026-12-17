@@ -1630,5 +1630,45 @@
     "name": "SJ Marker CGS2",
     "image": "tcga/assets/sj-markers/SJM-CGS2.jpg",
     "imageVersion": "be3f00eaceaf"
+  },
+  {
+    "id": "TOKEN-GT-MDB",
+    "set": "MDB",
+    "kind": "guard",
+    "name": "Guard Token MDB",
+    "image": "tcga/assets/guard-tokens/GT-MDB.jpg",
+    "imageVersion": "38f9c9764b24"
+  },
+  {
+    "id": "TOKEN-MDB",
+    "set": "MDB",
+    "kind": "energy",
+    "name": "Energy Marker MDB",
+    "image": "tcga/assets/energy/MDB.jpg",
+    "imageVersion": "5f30c15ac845"
+  },
+  {
+    "id": "TOKEN-SJM-MDB1",
+    "set": "MDB",
+    "kind": "sj",
+    "name": "SJ Marker MDB1",
+    "image": "tcga/assets/sj-markers/SJM-MDB1.jpg",
+    "imageVersion": "fd6864443926"
+  },
+  {
+    "id": "TOKEN-SJM-MDB2",
+    "set": "MDB",
+    "kind": "sj",
+    "name": "SJ Marker MDB2",
+    "image": "tcga/assets/sj-markers/SJM-MDB2.jpg",
+    "imageVersion": "88633f8adf27"
+  },
+  {
+    "id": "TOKEN-SJM-MDB3",
+    "set": "MDB",
+    "kind": "sj",
+    "name": "SJ Marker MDB3",
+    "image": "tcga/assets/sj-markers/SJM-MDB3.jpg",
+    "imageVersion": "9d9e97e6e36f"
   }
 ]

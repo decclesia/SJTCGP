@@ -203,6 +203,13 @@
     "imageVersion": "d3c74e2749ad"
   },
   {
+    "id": "TOKEN-MDB",
+    "set": "MDB",
+    "name": "Energy Marker MDB",
+    "image": "tcga/assets/energy/MDB.jpg",
+    "imageVersion": "5f30c15ac845"
+  },
+  {
     "id": "TOKEN-MGD",
     "set": "MGD",
     "name": "Energy Marker MGD",
