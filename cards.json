@@ -22206,5 +22206,885 @@
     "deckLimit": 1,
     "orientation": "Landscape",
     "imageVersion": "c5a8aa56d456"
+  },
+  {
+    "number": "EW2-001",
+    "release": "EW2",
+    "set": "VOL",
+    "color": "Copper",
+    "image": "images/EW2-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "c4fd306542f6",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EW2-001-alt1.jpg",
+        "release": "EW2",
+        "imageVersion": "fd6d80f5615a"
+      }
+    ]
+  },
+  {
+    "number": "EW4-001",
+    "release": "EW4",
+    "set": "BEN",
+    "color": "Copper",
+    "image": "images/EW4-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "7e00a75f5bc3",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EW4-001-alt1.jpg",
+        "release": "EW4",
+        "imageVersion": "af4dc1f98de8"
+      }
+    ]
+  },
+  {
+    "number": "EW5-001",
+    "release": "EW5",
+    "set": "SJK",
+    "color": "Copper",
+    "image": "images/EW5-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "4db0c480a0a9",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EW5-001-alt1.jpg",
+        "release": "EW5",
+        "imageVersion": "32467b3afed1"
+      }
+    ]
+  },
+  {
+    "number": "EX11-001",
+    "release": "EX11",
+    "set": "MRN",
+    "color": "Pink",
+    "image": "images/EX11-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "92803c18dd83",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX11-001-alt1.jpg",
+        "release": "EX11",
+        "imageVersion": "39037607ff05"
+      }
+    ]
+  },
+  {
+    "number": "EX12-001",
+    "release": "EX12",
+    "set": "GRZ",
+    "color": "Pink",
+    "image": "images/EX12-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "baad2ed71258",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX12-001-alt1.jpg",
+        "release": "EX12",
+        "imageVersion": "ea98ed615687"
+      }
+    ]
+  },
+  {
+    "number": "EX13-001",
+    "release": "EX13",
+    "set": "BAK",
+    "color": "Red",
+    "image": "images/EX13-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "5c9cfb80e024",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX13-001-alt1.jpg",
+        "release": "EX13",
+        "imageVersion": "666525adf81f"
+      }
+    ]
+  },
+  {
+    "number": "EX14-001",
+    "release": "EX14",
+    "set": "SLD",
+    "color": "Green",
+    "image": "images/EX14-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "ff896b79e899",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX14-001-alt1.jpg",
+        "release": "EX14",
+        "imageVersion": "9dbf5917ebb9"
+      }
+    ]
+  },
+  {
+    "number": "EX15-001",
+    "release": "EX15",
+    "set": "IWK",
+    "color": "Yellow",
+    "image": "images/EX15-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "9093de5ceb9e",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX15-001-alt1.jpg",
+        "release": "EX15",
+        "imageVersion": "e06ebac64bf1"
+      }
+    ]
+  },
+  {
+    "number": "EX16-001",
+    "release": "EX16",
+    "set": "TKR",
+    "color": "Pink",
+    "image": "images/EX16-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "839a3c32b4d8",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX16-001-alt1.jpg",
+        "release": "EX16",
+        "imageVersion": "477a31397411"
+      }
+    ]
+  },
+  {
+    "number": "EX17-001",
+    "release": "EX17",
+    "set": "CHX",
+    "color": "Pink",
+    "image": "images/EX17-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "5513cca45700",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/EX17-001-alt1.jpg",
+        "release": "EX17",
+        "imageVersion": "41eacb9cfcee"
+      }
+    ]
+  },
+  {
+    "number": "SD14-001",
+    "release": "SD14",
+    "set": "DNT",
+    "color": "Yellow",
+    "image": "images/SD14-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "0e01794cda60",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD14-001-alt1.jpg",
+        "release": "SD14",
+        "imageVersion": "ce25cd98dc6d"
+      }
+    ]
+  },
+  {
+    "number": "SD16-001",
+    "release": "SD16",
+    "set": "KLK",
+    "color": "Red",
+    "image": "images/SD16-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "c34c9be1df13",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD16-001-alt1.jpg",
+        "release": "SD16",
+        "imageVersion": "372752c3ffb9"
+      }
+    ]
+  },
+  {
+    "number": "SD17-001",
+    "release": "SD17",
+    "set": "OPC",
+    "color": "Blue",
+    "image": "images/SD17-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "c7688fe8d93a",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD17-001-alt1.jpg",
+        "release": "SD17",
+        "imageVersion": "b739feee27ff"
+      }
+    ]
+  },
+  {
+    "number": "SD18-001",
+    "release": "SD18",
+    "set": "ASC",
+    "color": "Yellow",
+    "image": "images/SD18-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "0d118b3e5994",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD18-001-alt1.jpg",
+        "release": "SD18",
+        "imageVersion": "131567237bf7"
+      }
+    ]
+  },
+  {
+    "number": "SD19-001",
+    "release": "SD19",
+    "set": "SLF",
+    "color": "Blue",
+    "image": "images/SD19-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "cb283b35c04e",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD19-001-alt1.jpg",
+        "release": "SD19",
+        "imageVersion": "3a6d61b2cb33"
+      }
+    ]
+  },
+  {
+    "number": "SD20-001",
+    "release": "SD20",
+    "set": "FTL",
+    "color": "Red",
+    "image": "images/SD20-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "5be2abb43cd9",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD20-001-alt1.jpg",
+        "release": "SD20",
+        "imageVersion": "df932e7a4430"
+      }
+    ]
+  },
+  {
+    "number": "SD21-001",
+    "release": "SD21",
+    "set": "EDZ",
+    "color": "Green",
+    "image": "images/SD21-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "e4749bd74f79",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/SD21-001-alt1.jpg",
+        "release": "SD21",
+        "imageVersion": "7b11689e1c1a"
+      }
+    ]
+  },
+  {
+    "number": "ST10-001",
+    "release": "ST10",
+    "set": "NRT",
+    "color": "Yellow",
+    "image": "images/ST10-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "ea2ff81139a4",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST10-001-alt1.jpg",
+        "release": "ST10",
+        "imageVersion": "5c8ff5cb0d4f"
+      }
+    ]
+  },
+  {
+    "number": "ST10-026",
+    "release": "ST10",
+    "set": "KLK",
+    "color": "Red",
+    "image": "images/ST10-026.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "c3d6e4961913",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST10-026-alt1.jpg",
+        "release": "ST10",
+        "imageVersion": "d25c5616cc4b"
+      }
+    ]
+  },
+  {
+    "number": "ST10-051",
+    "release": "ST10",
+    "set": "MHK",
+    "color": "Green",
+    "image": "images/ST10-051.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "28d694d2a546",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST10-051-alt1.jpg",
+        "release": "ST10",
+        "imageVersion": "7a1f776829dc"
+      }
+    ]
+  },
+  {
+    "number": "ST10-076",
+    "release": "ST10",
+    "set": "OPC",
+    "color": "Blue",
+    "image": "images/ST10-076.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "2882dc6cb6b3",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST10-076-alt1.jpg",
+        "release": "ST10",
+        "imageVersion": "b45cd8e2222a"
+      }
+    ]
+  },
+  {
+    "number": "ST10-101",
+    "release": "ST10",
+    "set": "DBL",
+    "color": "Pink",
+    "image": "images/ST10-101.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "41e741ff4cf9",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST10-101-alt1.jpg",
+        "release": "ST10",
+        "imageVersion": "5909794c1795"
+      }
+    ]
+  },
+  {
+    "number": "ST11-001",
+    "release": "ST11",
+    "set": "HKY",
+    "color": "Yellow",
+    "image": "images/ST11-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "d17fb5a2f6d0",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST11-001-alt1.jpg",
+        "release": "ST11",
+        "imageVersion": "a2e3519faafe"
+      }
+    ]
+  },
+  {
+    "number": "ST11-021",
+    "release": "ST11",
+    "set": "HNI",
+    "color": "Red",
+    "image": "images/ST11-021.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "d20c60dd0b7b",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST11-021-alt1.jpg",
+        "release": "ST11",
+        "imageVersion": "7ff2c21046d5"
+      }
+    ]
+  },
+  {
+    "number": "ST11-041",
+    "release": "ST11",
+    "set": "FRE",
+    "color": "Green",
+    "image": "images/ST11-041.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "f77c1c6e4009",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST11-041-alt1.jpg",
+        "release": "ST11",
+        "imageVersion": "1f15671bd2d6"
+      }
+    ]
+  },
+  {
+    "number": "ST11-061",
+    "release": "ST11",
+    "set": "KNB",
+    "color": "Blue",
+    "image": "images/ST11-061.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "3590d0cf10ba",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST11-061-alt1.jpg",
+        "release": "ST11",
+        "imageVersion": "585625d3be3c"
+      }
+    ]
+  },
+  {
+    "number": "ST11-081",
+    "release": "ST11",
+    "set": "BLK",
+    "color": "Pink",
+    "image": "images/ST11-081.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "ea6d742c8b25",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST11-081-alt1.jpg",
+        "release": "ST11",
+        "imageVersion": "eb6da5eb23ce"
+      }
+    ]
+  },
+  {
+    "number": "ST12-001",
+    "release": "ST12",
+    "set": "ASC",
+    "color": "Yellow",
+    "image": "images/ST12-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "d323315b15e0",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST12-001-alt1.jpg",
+        "release": "ST12",
+        "imageVersion": "40d7bd66f125"
+      }
+    ]
+  },
+  {
+    "number": "ST12-026",
+    "release": "ST12",
+    "set": "OPM",
+    "color": "Red",
+    "image": "images/ST12-026.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "f460ce58bcda",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST12-026-alt1.jpg",
+        "release": "ST12",
+        "imageVersion": "25f097743520"
+      }
+    ]
+  },
+  {
+    "number": "ST12-051",
+    "release": "ST12",
+    "set": "KGD",
+    "color": "Green",
+    "image": "images/ST12-051.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "77ac0eb8b601",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST12-051-alt1.jpg",
+        "release": "ST12",
+        "imageVersion": "5945f586f850"
+      }
+    ]
+  },
+  {
+    "number": "ST12-076",
+    "release": "ST12",
+    "set": "SLF",
+    "color": "Blue",
+    "image": "images/ST12-076.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "dfe1b4f3425d",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST12-076-alt1.jpg",
+        "release": "ST12",
+        "imageVersion": "fa1386d90876"
+      }
+    ]
+  },
+  {
+    "number": "ST12-101",
+    "release": "ST12",
+    "set": "MHA",
+    "color": "Pink",
+    "image": "images/ST12-101.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "764b4382c9a7",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST12-101-alt1.jpg",
+        "release": "ST12",
+        "imageVersion": "dac60bad51c7"
+      }
+    ]
+  },
+  {
+    "number": "ST13-001",
+    "release": "ST13",
+    "set": "RVM",
+    "color": "Yellow",
+    "image": "images/ST13-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "c80cc798cc95",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST13-001-alt1.jpg",
+        "release": "ST13",
+        "imageVersion": "6ef97d094095"
+      }
+    ]
+  },
+  {
+    "number": "ST13-026",
+    "release": "ST13",
+    "set": "FTL",
+    "color": "Red",
+    "image": "images/ST13-026.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "50ed3163202d",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST13-026-alt1.jpg",
+        "release": "ST13",
+        "imageVersion": "c7f9abfb0de7"
+      }
+    ]
+  },
+  {
+    "number": "ST13-051",
+    "release": "ST13",
+    "set": "EDZ",
+    "color": "Green",
+    "image": "images/ST13-051.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "4649c93f0e23",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST13-051-alt1.jpg",
+        "release": "ST13",
+        "imageVersion": "6743342c0b78"
+      }
+    ]
+  },
+  {
+    "number": "ST13-076",
+    "release": "ST13",
+    "set": "SLE",
+    "color": "Blue",
+    "image": "images/ST13-076.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "e5d8f5ff7828",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST13-076-alt1.jpg",
+        "release": "ST13",
+        "imageVersion": "345e623f81e5"
+      }
+    ]
+  },
+  {
+    "number": "ST13-101",
+    "release": "ST13",
+    "set": "DRK",
+    "color": "Pink",
+    "image": "images/ST13-101.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "bb85ac8c276a",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST13-101-alt1.jpg",
+        "release": "ST13",
+        "imageVersion": "1ca54d70a9cb"
+      }
+    ]
+  },
+  {
+    "number": "ST9-001",
+    "release": "ST9",
+    "set": "DNT",
+    "color": "Yellow",
+    "image": "images/ST9-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "9c96ac7b02b9",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST9-001-alt1.jpg",
+        "release": "ST9",
+        "imageVersion": "1e5638720c19"
+      }
+    ]
+  },
+  {
+    "number": "ST9-101",
+    "release": "ST9",
+    "set": "DRR",
+    "color": "Pink",
+    "image": "images/ST9-101.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "ca3711a20110",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/ST9-101-alt1.jpg",
+        "release": "ST9",
+        "imageVersion": "8a52419081d1"
+      }
+    ]
+  },
+  {
+    "number": "VS2-001",
+    "release": "VS2",
+    "set": "JBA",
+    "color": "Blue",
+    "image": "images/VS2-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "428a70d46c24",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/VS2-001-alt1.jpg",
+        "release": "VS2",
+        "imageVersion": "2d8e82216b94"
+      }
+    ]
+  },
+  {
+    "number": "VS3-001",
+    "release": "VS3",
+    "set": "KNY",
+    "color": "Pink",
+    "image": "images/VS3-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "31784620c45e",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/VS3-001-alt1.jpg",
+        "release": "VS3",
+        "imageVersion": "6ccfd8d4f124"
+      }
+    ]
+  },
+  {
+    "number": "VS4-001",
+    "release": "VS4",
+    "set": "JJK",
+    "color": "Red",
+    "image": "images/VS4-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "3c0a3a952393",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/VS4-001-alt1.jpg",
+        "release": "VS4",
+        "imageVersion": "a232c87333b4"
+      }
+    ]
+  },
+  {
+    "number": "VS5-001",
+    "release": "VS5",
+    "set": "INY",
+    "color": "Blue",
+    "image": "images/VS5-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "aee4e67ba2aa",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/VS5-001-alt1.jpg",
+        "release": "VS5",
+        "imageVersion": "817b7357fa6a"
+      }
+    ]
+  },
+  {
+    "number": "VS6-001",
+    "release": "VS6",
+    "set": "DBL",
+    "color": "Green",
+    "image": "images/VS6-001.jpg",
+    "deckZone": "Main",
+    "cardType": "Leader",
+    "deckLimit": 1,
+    "orientation": "Portrait",
+    "imageVersion": "38c8a59f7de9",
+    "altImages": [
+      {
+        "label": "Alt Art",
+        "image": "images/VS6-001-alt1.jpg",
+        "release": "VS6",
+        "imageVersion": "06d80d5da898"
+      }
+    ]
   }
 ]
